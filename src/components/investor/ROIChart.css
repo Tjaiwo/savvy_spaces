@@ -1,0 +1,109 @@
+.roi-chart-wrapper {
+    margin-bottom: 2rem;
+}
+
+.roi-chart-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.roi-chart-header > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Period tabs */
+.roi-period-tabs {
+    display: flex;
+    gap: 0.375rem;
+    flex-wrap: wrap;
+}
+
+.roi-period-tab {
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--color-slate-200);
+    background: var(--color-slate-50);
+    color: var(--color-slate-500);
+    transition: all 0.15s ease;
+}
+
+.roi-period-tab:hover {
+    border-color: var(--color-slate-300);
+    color: var(--color-slate-700);
+}
+
+.roi-period-tab--active {
+    background: var(--color-gold-500, #d4af37);
+    border-color: var(--color-gold-500, #d4af37);
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .roi-chart-header { flex-direction: column; }
+}
+
+
+.roi-chart-title {
+    font-size: 1.25rem;
+    font-family: var(--font-serif);
+    font-weight: 700;
+    color: var(--color-slate-900);
+    margin-bottom: 0.25rem;
+}
+
+.roi-chart-subtitle {
+    color: var(--color-slate-500);
+    font-size: 0.875rem;
+}
+
+.roi-stats-container {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.roi-stat-box {
+    text-align: right;
+}
+
+.roi-stat-box.border-left {
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--color-slate-200);
+}
+
+.roi-stat-label {
+    font-size: 0.75rem;
+    color: var(--color-slate-500);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+.roi-stat-label.success {
+    color: var(--color-success);
+}
+
+.roi-stat-value {
+    font-weight: 700;
+    color: var(--color-slate-700);
+    font-size: 1.125rem;
+}
+
+.roi-stat-value.success {
+    color: var(--color-success);
+    font-size: 1.5rem;
+}
+
+.roi-graph-container {
+    height: 350px;
+    width: 100%;
+}

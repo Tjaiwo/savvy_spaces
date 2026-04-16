@@ -1,0 +1,236 @@
+/* ── Page layout ── */
+.manage-projects { max-width: 1100px; }
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.page-title { font-size: 1.5rem; font-weight: 700; color: var(--color-slate-900); margin-bottom: 0.25rem; }
+.page-subtitle { color: var(--color-slate-500); }
+.loading-state { padding: 3rem; text-align: center; color: var(--color-slate-500); }
+
+/* ── Project cards ── */
+.projects-stack { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.project-row-card {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.5rem !important;
+    align-items: stretch;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.project-row-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.project-cover {
+    width: 160px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-slate-200);
+    min-height: 120px;
+}
+
+.project-info { flex: 1; display: flex; flex-direction: column; gap: 0.375rem; min-width: 0; }
+
+.project-info-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.125rem;
+}
+
+.project-row-name { font-size: 1.1rem; font-weight: 700; color: var(--color-slate-900); }
+
+.stage-badge {
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background: rgba(212, 175, 55, 0.15);
+    color: #a37f10;
+    white-space: nowrap;
+}
+
+.project-row-desc { font-size: 0.85rem; color: var(--color-slate-500); line-height: 1.5; }
+
+.project-row-meta {
+    display: flex;
+    gap: 1.25rem;
+    font-size: 0.8rem;
+    color: var(--color-slate-500);
+    margin-top: 0.25rem;
+}
+
+.project-row-meta strong { color: var(--color-slate-700); }
+
+/* ── ROI Summary chips ── */
+.roi-summary {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.roi-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    color: var(--color-slate-600);
+    background: var(--color-slate-100);
+    border: 1px solid var(--color-slate-200);
+}
+
+.roi-chip strong { color: var(--color-slate-800); font-weight: 700; }
+
+.roi-unset {
+    font-size: 0.78rem;
+    color: var(--color-slate-400);
+    font-style: italic;
+    margin-top: 0.375rem;
+}
+
+/* ── Actions column ── */
+.project-actions-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 180px;
+    border-left: 1px solid var(--color-slate-100);
+    padding-left: 1.5rem;
+    flex-shrink: 0;
+}
+
+.stage-edit-block { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.stage-select {
+    width: 100%;
+    font-size: 0.875rem;
+    cursor: pointer;
+    background-color: #fff;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--color-slate-300);
+    border-radius: var(--radius-md, 6px);
+    color: var(--color-slate-800);
+    outline: none;
+}
+
+.stage-select:focus { border-color: var(--color-gold-500, #d4af37); }
+
+.stage-edit-btns { display: flex; gap: 0.5rem; }
+
+.project-empty { color: var(--color-slate-500); }
+
+/* ── ROI Modal ── */
+.roi-modal-hint {
+    font-size: 0.82rem;
+    color: var(--color-slate-500);
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+    padding: 0.75rem 1rem;
+    background: var(--color-slate-50);
+    border-radius: 8px;
+    border: 1px solid var(--color-slate-200);
+}
+
+.roi-modal-hint code {
+    background: var(--color-slate-100);
+    padding: 0.1rem 0.3rem;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+.roi-inputs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1.25rem;
+}
+
+.roi-input-group { display: flex; flex-direction: column; }
+
+.roi-period-label {
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    padding: 0.25rem 0.55rem;
+    border-radius: 6px;
+    display: inline-block;
+    align-self: flex-start;
+    margin-bottom: 0.4rem;
+}
+
+.roi-period--monthly  { background: rgba(99,102,241,0.12); color: #5b21b6; }
+.roi-period--quarterly { background: rgba(16,185,129,0.12); color: #065f46; }
+.roi-period--halfyear { background: rgba(245,158,11,0.14); color: #92400e; }
+.roi-period--yearly   { background: rgba(212,175,55,0.18); color: #a37f10; }
+
+/* ── ROI saved state ── */
+.roi-saved-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 2rem 1rem;
+    color: #10b981;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.roi-saved-icon { color: #10b981; }
+
+/* ── Modal helpers ── */
+.modal-form { display: flex; flex-direction: column; width: 100%; }
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.input-wrapper { display: flex; flex-direction: column; margin-bottom: 1rem; }
+.input-label { font-size: 0.875rem; font-weight: 500; color: var(--color-slate-700); margin-bottom: 0.375rem; }
+.input-field {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.9rem;
+    border: 1px solid var(--color-slate-300);
+    border-radius: var(--radius-md, 6px);
+    color: var(--color-slate-900);
+    background: #fff;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.15s;
+}
+.input-field:focus { border-color: var(--color-gold-500, #d4af37); }
+
+.w-full { width: 100%; }
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.text-center { text-align: center; }
+.py-12 { padding-top: 3rem; padding-bottom: 3rem; }
+.animate-fade-in { animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 768px) {
+    .project-row-card { flex-direction: column; }
+    .project-cover { width: 100%; height: 180px; }
+    .project-actions-col { border-left: none; border-top: 1px solid var(--color-slate-100); padding-left: 0; padding-top: 1rem; min-width: unset; flex-direction: row; flex-wrap: wrap; }
+    .roi-inputs-grid { grid-template-columns: 1fr; }
+}

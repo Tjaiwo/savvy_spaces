@@ -1,0 +1,53 @@
+.admin-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.admin-sidebar {
+    width: 250px;
+    border-right: 1px solid var(--color-slate-200);
+    background-color: var(--color-white);
+    flex-shrink: 0;
+}
+
+.admin-nav {
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.admin-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    color: var(--color-slate-600);
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.admin-nav-link:hover {
+    background-color: var(--color-slate-50);
+    color: var(--color-slate-900);
+}
+
+.admin-nav-link.active {
+    background-color: rgba(212, 175, 55, 0.1);
+    color: var(--color-gold-600);
+}
+
+.admin-content {
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+    background-color: var(--color-slate-50);
+}

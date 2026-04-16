@@ -1,0 +1,18 @@
+.card {
+    background-color: var(--color-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-slate-200);
+    padding: 1.5rem;
+    transition: box-shadow var(--transition-normal);
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* Glass Variant inherits from global .glass in index.css */
+.card.glass {
+    /* Additional card-specific glass tweaks if needed */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
